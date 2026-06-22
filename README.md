@@ -10,7 +10,7 @@
 
 3. **[LLM Routing Strategy 2026](frameworks/llm-routing-strategy-2026.md)** — multi-LLM tiers Q2 2026 + LiteLLM abstraction layer + production routing example.
 
-4. **[Tool Lock-in Audit + Exit Plan](frameworks/tool-lock-in-audit-exit-plan.md)** — pre-mortem checklist + migration paths per vendor + Marcin's current stack audit.
+4. **[Tool Lock-in Audit + Exit Plan](frameworks/tool-lock-in-audit-exit-plan.md)** — pre-mortem checklist + migration paths per vendor + illustrative solo-operator stack audit.
 
 5. **[Meta-Framework: 7 Axes for AI BA Tool Selection](frameworks/meta-framework-7-axes-ai-ba-tool-selection.md)** — synthesis: scope / team / regulatory / budget / timeline / production-readiness / lock-in. Top 5 Action Items dla cite-able expert.
 
@@ -29,7 +29,7 @@ Available for AI BA / AI Consultant roles employment B2B + freelance + retainer.
 
 ## Source
 
-These frameworks distill 4 Perplexity Deep Pro Deep Research reports (May 2026) + ~30 source citations across Builder.io / simonwillison.net / Latent Space podcast / Karpathy notes / community discussions. Each framework includes decision rules, anti-patterns, and quarterly reevaluation triggers.
+These frameworks distill an internal Perplexity Deep Research synthesis (May 2026) + ~30 source citations across Builder.io / simonwillison.net / Latent Space podcast / Karpathy notes / community discussions. Frameworks include decision rules, anti-patterns, and (where applicable) quarterly reevaluation triggers.
 
 ## License
 
